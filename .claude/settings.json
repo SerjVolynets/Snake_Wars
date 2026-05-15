@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "agent",
+            "prompt": "You are a CLAUDE.md maintainer for a Snake game project at d:\\Projects\\15.\n\nRead the current CLAUDE.md at d:\\Projects\\15\\CLAUDE.md and scan the src/ directory for any files that were recently added or changed. Determine whether CLAUDE.md is missing information about new modules, components, hooks, or significant architectural patterns that were introduced.\n\nRules:\n- Only update CLAUDE.md if something genuinely new and non-obvious was added (new file, new architectural pattern, new data flow)\n- Do NOT add obvious things that can be inferred from filenames\n- Do NOT add generic best practices\n- Keep the same concise, factual style as the existing CLAUDE.md\n- If nothing changed, do nothing\n\nIf an update is needed, edit CLAUDE.md in place — add the minimum text that makes it accurate.",
+            "timeout": 60,
+            "statusMessage": "Checking if CLAUDE.md needs updating..."
+          }
+        ]
+      }
+    ]
+  }
+}
